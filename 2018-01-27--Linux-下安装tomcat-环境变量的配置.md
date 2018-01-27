@@ -1,8 +1,8 @@
 1.下载tomcat  jdk  以tar.gz格式                                                          
 2. 在/etc/profile 末尾加上     ---环境变量   End of /etc/profile              
-     export JAVA_HOME=/home/jdk/jdk1.8.0_121                       
-     export PATH=$JAVA_HOME/bin:$PATH                             
-     export CLASSPATH=.:$JAVA_HOME/lib/dt.jar:$JAVA_HOME/lib/tools.jar   
+       export JAVA_HOME=/home/jdk/jdk1.8.0_121                       
+       export PATH=$JAVA_HOME/bin:$PATH                             
+       export CLASSPATH=.:$JAVA_HOME/lib/dt.jar:$JAVA_HOME/lib/tools.jar   
 3.在etc/hosts 
        127.0.0.1       localhost             
        # special IPv6 addresses              
