@@ -33,8 +33,7 @@ import org.springframework.web.util.HtmlUtils;
 import com.huawei.netcare.lib.basic.util.FileUtilEx;
 
 /**
- * @author lKF17062
- *
+
  * 该类用于安全整改对各种参数进行安全性校验，以防止SQL注入、跨站脚本
  * 
  * 
