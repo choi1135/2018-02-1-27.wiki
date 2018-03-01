@@ -24,8 +24,7 @@ public class DateUtils
 	/**
      * Date format exception. Thrown when date format is illegal.
      * 
-     * @author h00180122
-     * @since EnterpriseSupport V100R001C00, Dec 29, 2011
+     *
      */
     public static class DateFormatException extends RuntimeException
     {
