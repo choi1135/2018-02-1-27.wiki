@@ -1,10 +1,6 @@
 /*
  * 文件名：DataTimeUtil.java
- * 版权：Copyright 2006-2007 Huawei Tech. Co. Ltd. All Rights Reserved. 
- * 描述�?DataTimeUtil.java
- * 修改人：x65556
- * 修改时间：Jan 8, 2008
- * 修改内容：新�?
+ 
  */
 package com.huawei.netcare.lite.common.util;
 
