@@ -18,3 +18,5 @@ tomcat-users.xml、web.xml、context.xml以及server.xml(这几个文件可以�
 8009Apache的侦听端口
 8005用于停止Tomcat的端口
 	关于tomcat-users.xml文件：具体的配置是给tomcat的管理员配置权限,一个参考如下图1所示：
+
+验证tomcat是否已完全启动，可以输入http://IP:8080/index.html看是否有tomcat的介绍页面出现，该页面是放在/home/support/apache-tomcat-6.0.24/webapps/ROOT目录下，如果需要自己验证所写的JSP或html，可以将相应的jsp放在此目录下来访问。
