@@ -1,16 +1,16 @@
-下载安装tomcat，如何配置环境变量？配置过程中是否和作者一样经常出现错误？
-请仔细读文及注意事项。
-工具/原料
-1，JDK：版本为jdk-7-windows-i586.exe
-  下载地址http://www.oracle.com/technetwork/java/javase/downloads/index.html
-2，tomcat：版本为apache-tomcat-7.0.33-windows-x86.zip
-  下载地址http://tomcat.apache.org/
-3，windows2003,32bit
-方法/步骤
-1.一、安装JDK和Tomcat
-1，安装JDK：直接运行jdk-7-windows-i586.exe可执行程序，默认安装即可。
-备注：路径可以其他盘符，不建议路径包含中文名及特殊符号。
-2、安装Tomcat：直接解压缩下载文件“apache-tomcat-7.0.33-windows-x86.zip”到C盘下。安装路径建议修改为：c:\tomcat。
+下载安装tomcat，如何配置环境变量？配置过程中是否和作者一样经常出现错误？  
+请仔细读文及注意事项。  
+工具/原料  
+1，JDK：版本为jdk-7-windows-i586.exe  
+  下载地址http://www.oracle.com/technetwork/java/javase/downloads/index.html  
+2，tomcat：版本为apache-tomcat-7.0.33-windows-x86.zip        
+  下载地址http://tomcat.apache.org/        
+3，windows2003,32bit           
+方法/步骤                 
+1.一、安装JDK和Tomcat                   
+1，安装JDK：直接运行jdk-7-windows-i586.exe可执行程序，默认安装即可。                   
+备注：路径可以其他盘符，不建议路径包含中文名及特殊符号。                   
+2、安装Tomcat：直接解压缩下载文件“apache-tomcat-7.0.33-windows-x86.zip”到C盘下。安装路径建议修改为：c:\tomcat。                     
 备注：如下载的是可执行文件，双击运行，默认安装即可。
 2.二、配置JDK环境变量（在步骤查看如何配置环境变量）
 1，新建变量名：JAVA_HOME，变量值：C:\Program Files\Java\jdk1.7.0
